@@ -1,0 +1,156 @@
+/* ===== ESTILO DE TUDO ===== */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f5f5f5;
+}
+
+/* container padrão das páginas (dashboard, listar, etc.) */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar {
+    width: 100%;
+    background: linear-gradient(90deg, #c9efb6, #f5c9e0);
+    padding: 12px 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    font-family: Arial, sans-serif;
+    font-weight: 600;
+    border-bottom: 1px solid #d6e8ca;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.10);
+}
+
+.navbar a {
+    color: #4f5e3a;
+}
+
+.navbar a.sair {
+    color: #8b2c63;
+}
+
+/* ===== PAGINA DE TAREFA (Nova / Editar) ===== */
+
+.caixa-tarefa {
+    max-width: 750px;
+    margin: 25px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.titulo-tarefa {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #6d8750;
+}
+
+.grupo-tarefa {
+    margin-bottom: 15px;
+}
+
+.rotulo-tarefa {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #555;
+}
+
+.campo-tarefa,
+.campo-tarefa-grande {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d4d4d4;
+    font-size: 15px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.campo-tarefa-grande {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.botao-salvar {
+    padding: 12px 18px;
+    background: #6d8750;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.botao-salvar:hover {
+    background: #5b7242;
+}
+
+.link-voltar {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #777;
+}
+
+.link-voltar:hover {
+    color: #333;
+}
+
+/* ===== LISTAGEM DE TAREFAS ===== */
+
+.card-tarefa {
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #eee;
+}
+
+.card-tarefa.pendente {
+    background: #fffbea;
+    border-color: #f2e1a8;
+}
+
+.card-tarefa.concluida {
+    background: #e8ffe8;
+    border-color: #b9e4b9;
+}
+
+.card-tarefa h4 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+}
+
+.card-tarefa small {
+    color: #777;
+    font-size: 12px;
+}
+
+/* Botao nas tarefas (links Concluir / Editar / Excluir) */
+.links-tarefa a {
+    font-size: 13px;
+    margin-right: 10px;
+}
+
+.links-tarefa a.excluir {
+    color: #c0392b;
+}
